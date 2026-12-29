@@ -1,0 +1,6 @@
+{
+  "name": "Dora Self Drive Cars",
+  "description": "Sanitized self-drive car rentals across Mumbai with doorstep delivery, Airport T1/T2 express handover, unlimited km plans, and zero hidden fees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,527 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dora Self Drive Cars — Mumbai</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="62cdcf7fe9c606ed===../../design-systems/dora-self-drive/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#1E293B',
+        'on-accent': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'whatsapp': '#15803D',
+        'on-whatsapp': '#FFFFFF',
+        'rating': '#D97706',
+        'light-primary': '#B91C1C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FFEDEA',
+        'light-on-primary-container': '#690005',
+        'light-secondary': '#1E293B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#ECF1FF',
+        'light-on-secondary-container': '#111C2D',
+        'light-tertiary': '#00497F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D2E4FF',
+        'light-on-tertiary-container': '#001C37',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9F9',
+        'light-on-background': '#1A1C1C',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DADADA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3F4',
+        'light-surface-container': '#EEEEEE',
+        'light-surface-container-high': '#E8E8E8',
+        'light-surface-container-highest': '#E2E2E2',
+        'light-on-surface': '#1A1C1C',
+        'light-surface-variant': '#F0F1F1',
+        'light-on-surface-variant': '#454747',
+        'light-outline': '#767777',
+        'light-outline-variant': '#E2E2E2',
+        'light-inverse-surface': '#2F3131',
+        'light-inverse-on-surface': '#F0F1F1',
+        'light-inverse-primary': '#FFB4AB',
+        'dark-primary': '#FFB4AB',
+        'dark-on-primary': '#690005',
+        'dark-primary-container': '#93000B',
+        'dark-on-primary-container': '#FFDAD6',
+        'dark-secondary': '#BCC7DE',
+        'dark-on-secondary': '#263143',
+        'dark-secondary-container': '#3C475A',
+        'dark-on-secondary-container': '#D8E3FB',
+        'dark-tertiary': '#A0CAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#00497E',
+        'dark-on-tertiary-container': '#D2E4FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121414',
+        'dark-on-background': '#E2E2E2',
+        'dark-surface': '#121414',
+        'dark-surface-dim': '#121414',
+        'dark-surface-bright': '#37393A',
+        'dark-surface-container-lowest': '#0C0F0F',
+        'dark-surface-container-low': '#1A1C1C',
+        'dark-surface-container': '#1E2020',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#333535',
+        'dark-on-surface': '#E2E2E2',
+        'dark-surface-variant': '#2F3131',
+        'dark-on-surface-variant': '#C6C6C7',
+        'dark-outline': '#909191',
+        'dark-outline-variant': '#454747',
+        'dark-inverse-surface': '#E2E2E2',
+        'dark-inverse-on-surface': '#2F3131',
+        'dark-inverse-primary': '#B91C1C',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Spline Sans"', 'sans-serif'],
+        'headline': ['"Spline Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col max-w-md mx-auto bg-light-background pb-24 relative">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">directions_car</span>
+        </div>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface leading-none">Dora Self Drive</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant flex items-center gap-gutter-xs mt-1">
+            <span class="material-symbols-outlined text-[13px] text-light-primary" aria-hidden="true">location_on</span>
+            <span>Mumbai</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="tel:+919820411223" class="inline-flex items-center gap-gutter-xs bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-gutter-md py-gutter-sm rounded-md font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">call</span>
+          <span data-design-text-token="label-sm">Call</span>
+        </a>
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open menu" onclick="document.getElementById(&#39;mobile-drawer&#39;).hidden = !document.getElementById(&#39;mobile-drawer&#39;).hidden" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container-low text-light-on-surface border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Collapsible Navigation Drawer -->
+    <nav id="mobile-drawer" hidden aria-label="Main navigation" class="bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-lg flex flex-col gap-gutter-sm">
+      <a href="#fleet" class="font-label text-label-lg text-light-on-surface py-gutter-xs">Our Fleet</a>
+      <a href="#usps" class="font-label text-label-lg text-light-on-surface py-gutter-xs">Pricing &amp; Plans</a>
+      <a href="#hubs" class="font-label text-label-lg text-light-on-surface py-gutter-xs">Mumbai Pickup Hubs</a>
+      <a href="#reviews" class="font-label text-label-lg text-light-on-surface py-gutter-xs">Customer Reviews</a>
+      <a href="#enquiry-cta" class="font-label text-label-lg text-light-primary py-gutter-xs">Get Custom Quote / Enquiry</a>
+    </nav>
+
+    <main class="flex flex-col gap-gutter-xl px-page-margin pt-gutter-lg">
+
+      <!-- Hero & Quick Search Card -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface text-balance">Drive Mumbai on Your Terms</h1>
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Sanitized self-drive cars with doorstep delivery across Mumbai &amp; Airport T1/T2.</p>
+        </div>
+
+        <!-- Quick Search Card -->
+        <form action="#fleet" class="bg-light-surface border border-light-outline-variant rounded-md shadow-sm p-gutter-lg flex flex-col gap-gutter-md">
+          <!-- Pickup Location -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Pickup location in Mumbai</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[18px] text-light-primary absolute left-3 pointer-events-none" aria-hidden="true">location_on</span>
+              <select class="w-full bg-light-surface text-light-on-surface border border-light-outline-variant rounded-sm pl-9 pr-gutter-md py-gutter-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option>Mumbai Airport (T1 / T2) — Express</option>
+                <option>Andheri East — Marol Hub</option>
+                <option>Bandra West — Linking Road</option>
+                <option>Thane West — Ghodbunder Rd</option>
+                <option>Navi Mumbai — Vashi</option>
+                <option>Doorstep Delivery (Home / Hotel)</option>
+              </select>
+            </div>
+          </label>
+
+          <!-- Same Drop-off Toggle -->
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+              <input type="checkbox" checked onchange="document.getElementById(&#39;dropoff-field&#39;).hidden = this.checked" class="rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Return at same location</span>
+            </label>
+          </div>
+
+          <div id="dropoff-field" hidden>
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Drop-off location</span>
+              <input type="text" placeholder="Enter drop-off hub or Mumbai address" class="w-full bg-light-surface text-light-on-surface border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm font-body text-body-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+          </div>
+
+          <!-- Pickup & Return Date/Time Grid -->
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Pickup date &amp; time</span>
+              <input type="text" value="30 Dec, 09:00 AM" class="w-full bg-light-surface text-light-on-surface border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm font-body text-body-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Return date &amp; time</span>
+              <input type="text" value="01 Jan, 09:00 AM" class="w-full bg-light-surface text-light-on-surface border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm font-body text-body-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+          </div>
+
+          <!-- Plan Type Chips -->
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Km plan:</span>
+            <div class="flex items-center gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-secondary text-light-on-secondary px-gutter-md py-gutter-xs rounded-full">Unlimited Km</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-surface-container-low text-light-on-surface-variant px-gutter-md py-gutter-xs rounded-full">300 Km/day</span>
+            </div>
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-xl py-gutter-md rounded-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-lg">Search Available Cars</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Trust Metrics Strip -->
+      <section aria-label="Trust highlights" class="grid grid-cols-3 gap-gutter-sm">
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col items-center text-center gap-gutter-xs">
+          <div class="flex items-center gap-gutter-xs text-rating">
+            <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">4.8</span>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Google Rating</span>
+        </div>
+
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col items-center text-center gap-gutter-xs">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">15,400+</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Mumbai Trips</span>
+        </div>
+
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col items-center text-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">verified_user</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Zero Hidden Fees</span>
+        </div>
+      </section>
+
+      <!-- Featured Fleet Section -->
+      <section id="fleet" class="flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface">Featured Mumbai Fleet</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">42 cars ready</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-lg">
+          <!-- Car 1: Maruti Swift -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md shadow-sm overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCdHavOiLql4nqfkmG6TyksxDpUEDfqxMC7w5Zr8okbay1vOv1QArXuxNydMHUXcRpMz06jGvdb7hWiNg99NlnDsVi_rcmVl9XD4UE3giDgZToHcc2WoSbM2tkWrlX-puTQF0nB8lSAkzbFrIv6BjtzDOa6EEBWrx2yYzwF0O-6ntibIFCx5bZwTosQ34UMgsTUPJRfVum2R7P-5PPZ9UKmdWzg_64dsvJiaOpeUsXN6mwB9g" alt="Maruti Swift VXi white hatchback" class="w-full h-44 object-cover bg-light-surface-container-low" data-stitch-original-src="7e2d7ee8a8dd9ee4===../../images/car_swift.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Maruti Swift VXi</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Hatchback • Manual • Petrol • 5 Seats</p>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-success bg-light-surface-container-low px-gutter-sm py-gutter-xs rounded-full shrink-0">Best Value</span>
+              </header>
+              <footer class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">₹1,299</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">/day • Unlimited km</span>
+                </div>
+                <button type="button" class="bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-on-primary-container">
+                  <span data-design-text-token="label-lg">Book Now</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Car 2: Hyundai Creta -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md shadow-sm overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBcCDhtnqGGwfCd5sBWDgzq1Z0QC-pTsdBbPLuLyIuPMo_6hgxZEXFCXT3ZiwtfZev4OXWLvUpEOi0v-LLVSmrZAmt163tA4jntRHCuV7prWZLGK54ky8PTOdwnZBYuuwOktcQe3jSUAfJ2-CK_uGEKLQdAdcc1Y0bqBXqXodlESXghCVQsWT2I3V2GfSeFh_49WNMYukZWpD9-P_ty6aCHmyGy5MI02JvNSqiHdMIv7VijMw" alt="Hyundai Creta SX crimson SUV" class="w-full h-44 object-cover bg-light-surface-container-low" data-stitch-original-src="9970c21e908e3f24===../../images/car_creta.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Hyundai Creta SX</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">SUV • Automatic • Petrol • 5 Seats</p>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container bg-light-primary-container px-gutter-sm py-gutter-xs rounded-full shrink-0">Popular</span>
+              </header>
+              <footer class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">₹2,499</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">/day • Unlimited km</span>
+                </div>
+                <button type="button" class="bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-on-primary-container">
+                  <span data-design-text-token="label-lg">Book Now</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Car 3: Toyota Innova Crysta -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md shadow-sm overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBZRMx6oprAiCKR6B4KsLcwOz5-yPfXozIDay8LhE5F93S-6vA4E30Txfcf1Ml_Jdn_yrpGQTWuw3Ptorf8PZ6_UB7f100MeUi8Uy7R0rVsMfIgLlwNNYYUi4qr4pfHaEhMJrhl-LSJmASvODG5dYrmr5CEXBzZ3KoOeJWhwwSgaJouyg4MIcWO16WyfvQemNfY-v43015Ky8-tZtxvmk6KX_WacxW7nyoN5fr5eF08WpPOCA" alt="Toyota Innova Crysta silver 7-seater MUV" class="w-full h-44 object-cover bg-light-surface-container-low" data-stitch-original-src="eb1a8eb0783d155d===../../images/car_innova.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Toyota Innova Crysta</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">MUV • Automatic • Diesel • 7 Seats</p>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface bg-light-surface-container-low px-gutter-sm py-gutter-xs rounded-full shrink-0">Outstation</span>
+              </header>
+              <footer class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">₹3,499</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">/day • Unlimited km</span>
+                </div>
+                <button type="button" class="bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-on-primary-container">
+                  <span data-design-text-token="label-lg">Book Now</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Car 4: Tata Nexon EV -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded-md shadow-sm overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB3vhWXGD6Pcp6HiElMBBDf23g8-bKY7uEBASvF1tE3WCmjh_MKXHBWula6dsXujVbH0Zv65Wx5bld1aPWRzXDB7BWDrSdmk7W9XT6Reo3rRAFfn44CO6t0v7YQsNqNB1lGQERLXLkBG7lyfeqnXshOopeK3qB2q0mFDaf9JHwzR6ZajSOQ_xfjcEwgSWNj_0qvD_g8xuV5yHDExb-aTHWfY_-xY0PeHfGijNi11mRr1bb3NopuZw" alt="Tata Nexon EV Max slate-grey electric SUV" class="w-full h-44 object-cover bg-light-surface-container-low" data-stitch-original-src="20e457c8d2f6a3c3===../../images/car_nexon_ev.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Tata Nexon EV Max</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Compact SUV • Automatic • Electric • 5 Seats</p>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-tertiary-container bg-light-tertiary-container px-gutter-sm py-gutter-xs rounded-full shrink-0">Zero Fuel</span>
+              </header>
+              <footer class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">₹2,199</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">/day • Unlimited km</span>
+                </div>
+                <button type="button" class="bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-on-primary-container">
+                  <span data-design-text-token="label-lg">Book Now</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+        </div>
+
+        <!-- COMPONENT: button-secondary -->
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-light-surface text-light-on-surface border border-light-outline-variant px-gutter-lg py-gutter-md rounded-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+          <span data-design-text-token="label-lg">Explore Full Fleet (42 Cars)</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </button>
+      </section>
+
+      <!-- Why Dora USPs -->
+      <section id="usps" class="flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface">Why Drive with Dora</h2>
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">all_inclusive</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Unlimited Km</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Drive to Lonavala, Pune, or Goa with zero per-km anxiety.</p>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">local_shipping</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Doorstep Delivery</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Home, office, or Mumbai Airport T1/T2 handover in 15 mins.</p>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">receipt_long</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Zero Hidden Fees</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Clear GST, FASTag &amp; refundable deposit shown upfront.</p>
+          </div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">support_agent</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">24x7 Support</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Instant Mumbai roadside assistance &amp; WhatsApp helpdesk.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mumbai Pickup Hubs -->
+      <section id="hubs" class="flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface">Mumbai Pickup Hubs</h2>
+        <div class="flex flex-wrap gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-surface border border-light-outline-variant text-light-on-surface px-gutter-md py-gutter-sm rounded-full">Airport T1 &amp; T2</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-surface border border-light-outline-variant text-light-on-surface px-gutter-md py-gutter-sm rounded-full">Andheri East</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-surface border border-light-outline-variant text-light-on-surface px-gutter-md py-gutter-sm rounded-full">Bandra West</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-surface border border-light-outline-variant text-light-on-surface px-gutter-md py-gutter-sm rounded-full">Powai</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-surface border border-light-outline-variant text-light-on-surface px-gutter-md py-gutter-sm rounded-full">Thane West</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-surface border border-light-outline-variant text-light-on-surface px-gutter-md py-gutter-sm rounded-full">Navi Mumbai (Vashi)</span>
+        </div>
+      </section>
+
+      <!-- Customer Reviews -->
+      <section id="reviews" class="flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface">Mumbai Driver Reviews</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">2,140+ reviews</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Rohan Kulkarni</span>
+              <div class="flex items-center gap-gutter-xs text-rating">
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">5.0</span>
+              </div>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Booked a Creta Automatic for a weekend Lonavala trip. Delivered to my Bandra building right on time and deposit was refunded within 4 hours of return.</p>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Bandra West • Hyundai Creta SX</span>
+          </article>
+
+          <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Priya Nair</span>
+              <div class="flex items-center gap-gutter-xs text-rating">
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">4.9</span>
+              </div>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Picked up a Swift directly outside T2 Arrivals at 6 AM. Clean interiors, working FASTag, and zero paperwork hassle.</p>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Mumbai Airport T2 • Maruti Swift VXi</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- Custom Quote / Corporate & Wedding Banner -->
+      <section id="enquiry-cta" class="bg-accent text-on-accent rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-accent">Outstation, Wedding or Monthly Plan?</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-accent">Get a custom Mumbai quote in 15 minutes with zero obligation.</p>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" class="flex-1 bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-md font-label text-label-lg">
+            <span data-design-text-token="label-lg">Get Free Quote</span>
+          </button>
+          <button type="button" class="inline-flex items-center justify-center gap-gutter-xs bg-whatsapp text-on-whatsapp px-gutter-lg py-gutter-sm rounded-md font-label text-label-lg">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">WhatsApp</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-section border-t border-light-outline-variant px-page-margin py-gutter-xl flex flex-col gap-gutter-md bg-light-surface">
+      <div class="flex items-center justify-between">
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Dora Self Drive Cars</span>
+        <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">+91 98204 11223</span>
+      </div>
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <a href="#fleet" class="font-body text-body-md text-light-on-surface-variant">Our Fleet</a>
+        <a href="#usps" class="font-body text-body-md text-light-on-surface-variant">Pricing &amp; Tariff</a>
+        <a href="#hubs" class="font-body text-body-md text-light-on-surface-variant">Mumbai Locations</a>
+        <a href="#enquiry-cta" class="font-body text-body-md text-light-on-surface-variant">FAQs &amp; Policies</a>
+      </div>
+      <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">© 2026 Dora Self Drive Cars Mumbai. All rights reserved.</p>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="#whatsapp" aria-label="Chat on WhatsApp" class="fixed bottom-20 right-4 z-40 w-12 h-12 rounded-full bg-whatsapp text-on-whatsapp shadow-md flex items-center justify-center transition-transform duration-state-change ease-state-change hover:scale-105">
+      <span class="material-symbols-outlined text-[24px]" aria-hidden="true">chat</span>
+    </a>
+
+    <!-- Sticky Mobile Bottom Bar -->
+    <div class="fixed bottom-0 inset-x-0 z-50 max-w-md mx-auto bg-light-surface border-t border-light-outline-variant px-page-margin py-gutter-sm grid grid-cols-3 gap-gutter-sm shadow-md">
+      <a href="tel:+919820411223" class="inline-flex items-center justify-center gap-gutter-xs bg-light-surface-container-low text-light-on-surface border border-light-outline-variant py-gutter-sm rounded-md font-label text-label-lg">
+        <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">call</span>
+        <span data-design-text-token="label-lg">Call</span>
+      </a>
+      <a href="#whatsapp" class="inline-flex items-center justify-center gap-gutter-xs bg-whatsapp text-on-whatsapp py-gutter-sm rounded-md font-label text-label-lg">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+        <span data-design-text-token="label-lg">WhatsApp</span>
+      </a>
+      <a href="#fleet" class="inline-flex items-center justify-center gap-gutter-xs bg-light-primary text-light-on-primary py-gutter-sm rounded-md font-label text-label-lg">
+        <span data-design-text-token="label-lg">Book Now</span>
+      </a>
+    </div>
+
+  </div>
+
+
+</body></html>

@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core Brand & Semantic Tokens from Stitch Design */
+  --color-accent: #1E293B;
+  --color-on-accent: #FFFFFF;
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-whatsapp: #15803D;
+  --color-on-whatsapp: #FFFFFF;
+  --color-rating: #D97706;
+
+  /* Light Palette Tokens */
+  --color-light-primary: #B91C1C;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #FFEDEA;
+  --color-light-on-primary-container: #690005;
+  --color-light-secondary: #1E293B;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #ECF1FF;
+  --color-light-on-secondary-container: #111C2D;
+  --color-light-tertiary: #00497F;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #D2E4FF;
+  --color-light-on-tertiary-container: #001C37;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #F9F9F9;
+  --color-light-on-background: #1A1C1C;
+  --color-light-surface: #FFFFFF;
+  --color-light-surface-dim: #DADADA;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F3F3F4;
+  --color-light-surface-container: #EEEEEE;
+  --color-light-surface-container-high: #E8E8E8;
+  --color-light-surface-container-highest: #E2E2E2;
+  --color-light-on-surface: #1A1C1C;
+  --color-light-surface-variant: #F0F1F1;
+  --color-light-on-surface-variant: #454747;
+  --color-light-outline: #767777;
+  --color-light-outline-variant: #E2E2E2;
+  --color-light-inverse-surface: #2F3131;
+  --color-light-inverse-on-surface: #F0F1F1;
+  --color-light-inverse-primary: #FFB4AB;
+
+  /* Typography */
+  --font-display: "Spline Sans", system-ui, -apple-system, sans-serif;
+  --font-headline: "Spline Sans", system-ui, -apple-system, sans-serif;
+  --font-title: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "Fira Code", ui-monospace, monospace;
+
+  /* Radius Scale */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* Easing */
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-light-background);
+    color: var(--color-light-on-surface);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Ensure reduced motion preference is respected */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Smooth sheet slide-in animations (compositor-only) */
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes sheetSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-modal-fade {
+  animation: modalFadeIn 180ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-sheet-up {
+  animation: sheetSlideUp 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
